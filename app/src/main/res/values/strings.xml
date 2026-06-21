@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">No Splash</string>
+    <string name="xposed_description">TMAP, 네이버지도, 배민 시작 화면을 최대한 짧게 줄입니다.</string>
+</resources>
